@@ -4,26 +4,26 @@ Welcome to the freefastchargers wiki!
 ## province
 
 ### Brabant
-*   Tilburg, Heyhoefpromenade 115
-*   Halsteren, Nijverheidsweg 8a  
+Tilburg, Heyhoefpromenade 115, Lidl
+Halsteren, Nijverheidsweg 8a , Lidl
 
 ### Drente
-*    Emmen, Noordbargerstraat 23a
+Emmen, Noordbargerstraat 23a, Lidl
 
 ### Friesland
-*   Leeuwarden, Molenkelder 55
-*     Wolvega, Spoorlaan
+Leeuwarden, Molenkelder 55, Lidl
+Wolvega, Spoorlaan, Lidl
 
 
 ### Noord Holland
-*   Zaandam, Dr. H.G. Scholtenstraat 5
-*   Huizen, Warandebergstraat 10
+Zaandam, Dr. H.G. Scholtenstraat 5, Lidl
+Huizen, Warandebergstraat 10, Lidl
 
 
 ### Overijssel
-    Hengelo, Enschedesestraat 239 
+Hengelo, Enschedesestraat 239 , Lidl
 
 
 ### Utrecht
-*   Woerden, Iepenlaan 1
-
+Woerden, Iepenlaan 1, Lidl
+Nieuwegein, A27 beide kanten, Ionity
