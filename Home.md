@@ -14,6 +14,8 @@ Emmen, Noordbargerstraat 23a, Lidl
 Leeuwarden, Molenkelder 55, Lidl
 Wolvega, Spoorlaan, Lidl
 
+### Gelderland
+Harderwijk, bij Burger King, Tango
 
 ### Noord Holland
 Zaandam, Dr. H.G. Scholtenstraat 5, Lidl
